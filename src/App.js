@@ -90,7 +90,7 @@ const App = () => {
       <div className="container">
         <div className="generator">
           <h2 className="generator__header">
-           Password Generator (PR Preview v1)
+           Password Generator (PR Preview v2)
           </h2>
           <div className="generator__password">
             <h3 >{password}</h3>
@@ -127,8 +127,7 @@ const App = () => {
             hideProgressBar={false}
             newestOnTop={false}
             closeOnClick
-            rtl={false}
-            pauseOnFocusLoss
+            rtl={false}\n            pauseOnFocusLoss
             draggable
             pauseOnHover
           />
